@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Website pendaftaran Mahasiswa- Pendaftaran</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>Website Kegiatan Mahasiswa</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="pendaftaran.html">Pendaftaran</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+
+            <h2>Form Pendaftaran</h2>
+
+            <!-- Nama -->
+            <label for="nama">Nama</label>
+            <input
+                type="text"
+                name="nama"
+                placeholder="Masukkan nama anda"
+                required
+            />
+            <br />
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input
+                type="email"
+                name="email"
+                placeholder="Masukkan email anda"
+                required
+            />
+            <br />
+
+            <!-- Password -->
+            <label for="password">Password</label>
+            <input
+                type="password"
+                name="password"
+                placeholder="Masukkan sandi anda"
+                required
+            />
+            <br />
+
+            <!-- Date -->
+            <label for="ttl">Tanggal Lahir</label>
+            <input type="date" name="tanggal_lahir" required />
+            <br />
+
+            <!-- Time -->
+            <label for="daftar">Waktu Daftar</label>
+            <input type="time" name="daftar" />
+            <br />
+
+            <!-- Upload -->
+            <label for="profil">Upload profile</label>
+            <input type="file" name="profile" />
+            <br />
+
+            <!-- Number -->
+            <label for="umur">Umur</label>
+            <input type="number" name="umur" min="1" max="100" />
+            <br />
+
+            <!-- Gender -->
+            <label for="gender">Gender</label>
+            <input type="radio" name="gender" value="laki-laki" />Laki-laki
+            <input type="radio" name="gender" value="perempuan" />Perempuan
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Website Kegiatan Mahasiswa</p>
+    </footer>
+
+</body>
+</html>

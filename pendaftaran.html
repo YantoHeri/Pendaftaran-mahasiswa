@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P8</title>
+    <link rel="stylesheet" href="stylae.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Website Kegiatan Mahasiswa</h1>
+    </header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="pendaftaran.html">pendaftaran</a></li>
+        <li><a href="profil.html">profil</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section>
+        <h2>Form Pendaftaran</h2>
+
+        <!-- form -->
+
+        <!-- text -->
+
+        <form action="">
+          <label>Nama :</label>
+          <input
+            type="text"
+            name="nama"
+            placeholder="masukan nama anda"
+            required
+          />
+          <br />
+
+          <!-- email -->
+
+          <label>email :</label>
+          <input
+            type="email"
+            name="email"
+            placeholder="masukan email anda"
+            required
+          />
+          <br />
+
+          <!-- date -->
+
+          <label>date :</label>
+          <input
+            type="date"
+            name="nama"
+            placeholder="tanggal_lahir"
+            required
+          /><br />
+
+          <!-- time -->
+
+          <label>Waktu daftar :</label>
+          <input
+            type="time"
+            name="daftar"
+            placeholder="masukan nama anda"
+            required
+          />
+          <br />
+
+          <!-- upload -->
+
+          <label>Upload Profil :</label>
+          <input type="file" name="profil" />
+          <br />
+
+          <!-- number -->
+
+          <label>unsur :</label>
+          <input type="number" name="unsur" min="1" max="100" />
+          <br />
+
+          <!-- radio button -->
+
+          <label>Gender :</label>
+          <input type="radio" name="gender" value="laki laki" />laki laki
+          <input type="radio" name="gender" value="perempua" />perempuan />
+          <br />
+
+          <!-- dropdown -->
+
+          <label>kegiatan :</label>
+          <select name="kegiatan">
+            <input type="kegiatan" />
+            <option value="">kegiatan</option>
+            <option value="webinar">webinar</option>
+            <option value="workshop">workshop</option>
+            <option value="sensasi">sensasi</option></select
+          ><br />
+
+          <!-- checkbox -->
+
+          <label>Minat :</label>
+          <input type="checkbox" name="minat" value="data_analyst" />data
+          analyst <input type="checkbox" name="minat" value="ui/ux" />ui/ux
+          design <input type="checkbox" name="minat" value="front_end" />front
+          end/>
+          <br />
+
+          <!-- textarea -->
+
+          <label>alamat lengkap></label>
+          <textarea
+            name="alamat"
+            rows="3"
+            cols="30"
+            placeholder="masukan alamat lengkap anda"
+          ></textarea>
+          <br />
+
+          <!-- button -->
+
+          <button type="submit">kirim data</button>
+          <button type="reset">reset</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copf; 2026 Website Kegiatan Mahasiswa</p>
+    </footer>
+  </body>
+</html>
